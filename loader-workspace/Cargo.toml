@@ -1,0 +1,11 @@
+# loader-workspace/Cargo.toml
+[workspace]
+resolver = "2"
+members = ["v0_baseline", "v1_evasion"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

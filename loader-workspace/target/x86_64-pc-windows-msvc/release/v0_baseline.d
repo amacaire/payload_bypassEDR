@@ -1,0 +1,1 @@
+C:\loader-workspace\target\x86_64-pc-windows-msvc\release\v0_baseline.exe: C:\loader-workspace\v0_baseline\src\../../payload.bin C:\loader-workspace\v0_baseline\src\main.rs C:\loader-workspace\v0_baseline\src\payload.rs C:\loader-workspace\v0_baseline\src\win32.rs

@@ -1,0 +1,11 @@
+# loader-workspace/v0_baseline/Cargo.toml
+[package]
+name = "v0_baseline"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "v0_baseline"
+path = "src/main.rs"
+
+[dependencies]

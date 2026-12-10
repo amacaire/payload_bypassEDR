@@ -1,0 +1,11 @@
+# loader-workspace/v1_evasion/Cargo.toml
+[package]
+name = "v1_evasion"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "v1_evasion"
+path = "src/main.rs"
+
+[dependencies]
